@@ -1,0 +1,6 @@
+dp_id,obs_id,filter,em_min,em_max,t_exptime,s_resolution,obs_release_date,access_url
+ADP.2024-12-18T21:34:16.365,646008,g_SDSS,4.06e-07,5.39e-07,900.0,0.8,2025-01-23T21:23:10Z,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-18T21:34:16.365
+ADP.2024-12-18T21:34:16.361,646005,u_SDSS,3.27e-07,3.83e-07,1000.0,1.041,2025-01-23T20:40:24Z,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-18T21:34:16.361
+ADP.2024-12-18T21:34:16.373,646014,i_SDSS,6.82e-07,8.38e-07,1200.0,1.088,2025-01-23T18:18:10Z,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-18T21:34:16.373
+ADP.2024-12-18T21:34:16.377,1803322,i_SDSS,6.82e-07,8.38e-07,1200.0,0.726,2025-01-23T17:53:09Z,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-18T21:34:16.377
+ADP.2024-12-18T21:34:16.369,646011,r_SDSS,5.61e-07,6.97e-07,1800.0,0.578,2025-01-23T17:53:09Z,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-18T21:34:16.369

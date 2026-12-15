@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this discovery dossier or offline verification bundle, please cite it as below."
+title: "NGC 7793-Euclid-dw1 (Euclid J235119.2-323209): Three-Facility Discovery of a Space-Resolved Local Volume Dwarf Galaxy Candidate Near NGC 7793"
+version: "1.0.0"
+date-released: "2026-12-15"
+doi: "10.5281/zenodo.25240276"
+url: "https://github.com/Belzedar94/euclid-dr1-ngc7793-dw1"
+authors:
+  - family-names: "Jimenez Alba"
+    given-names: "David"
+    orcid: "https://orcid.org/0009-0007-2264-3540"
+keywords:
+  - "dwarf galaxies"
+  - "Local Volume"
+  - "NGC 7793"
+  - "Sculptor Group"
+  - "Euclid DR1"
+  - "DECam DR10"
+  - "KiDS DR5"
+  - "TRGB"
+license: "MIT"

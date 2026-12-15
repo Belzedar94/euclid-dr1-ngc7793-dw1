@@ -1,0 +1,3 @@
+ctrl_id,tile_index,ctrl_ra,ctrl_dec,n_rows_4p5am,n_bit512_flagged,n_dqf_zero
+MER_C24,102038466,353.921815,-32.9882,7705,7705,0
+MER_C50,102039695,355.963722,-32.001649,11512,10342,1008

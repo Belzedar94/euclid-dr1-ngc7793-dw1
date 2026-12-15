@@ -1,0 +1,117 @@
+<?xml version="1.0"?>
+<results status="ok">
+  <input>
+    <objname>      357.829810 -32.535720 equ J2000    </objname>
+    <regSize>
+      5.0 deg
+    </regSize>
+  </input>
+  <result>
+    <desc>
+      E(B-V) Reddening
+    </desc>
+    <data>
+      <image>
+        https://irsa.ipac.caltech.edu:443//workspace/TMP_XBqSxd_3865249/DUST/357.82981_-32.53572_eq.v0001/p126Dust.fits
+      </image>
+      <table>
+        https://irsa.ipac.caltech.edu:443//workspace/TMP_XBqSxd_3865249/DUST/357.82981_-32.53572_eq.v0001/extinction.tbl
+      </table>
+    </data>
+    <statistics>
+      <refPixelValueSandF>
+             0.0109 (mag)
+      </refPixelValueSandF>
+      <refPixelValueSFD>
+             0.0127 (mag)
+      </refPixelValueSFD>
+      <refCoordinate>
+        357.829810 -32.535720 equ J2000
+      </refCoordinate>
+      <meanValueSandF>
+           0.0104 (mag)
+      </meanValueSandF>
+      <meanValueSFD>
+           0.0121 (mag)
+      </meanValueSFD>
+      <stdSandF>
+           0.0004 (mag)
+      </stdSandF>
+      <stdSFD>
+           0.0005 (mag)
+      </stdSFD>
+      <maxValueSandF>
+           0.0111 (mag)
+      </maxValueSandF>
+      <maxValueSFD>
+           0.0129 (mag)
+      </maxValueSFD>
+      <minValueSandF>
+           0.0097 (mag)
+      </minValueSandF>
+      <minValueSFD>
+           0.0113 (mag)
+      </minValueSFD>
+    </statistics>
+  </result>
+  <result>
+    <desc>
+      100 Micron Emission
+    </desc>
+    <data>
+      <image>
+        https://irsa.ipac.caltech.edu:443//workspace/TMP_XBqSxd_3865249/DUST/357.82981_-32.53572_eq.v0001/p126i100.fits
+      </image>
+    </data>
+    <statistics>
+      <refPixelValue>
+           0.6490 (MJy/sr)
+      </refPixelValue>
+      <refCoordinate>
+        357.829810 -32.535720 equ J2000
+      </refCoordinate>
+      <meanValue>
+         0.6197 (MJy/sr)
+      </meanValue>
+      <std>
+         0.0241 (MJy/sr)
+      </std>
+      <maxValue>
+         0.6599 (MJy/sr)
+      </maxValue>
+      <minValue>
+         0.5770 (MJy/sr)
+      </minValue>
+    </statistics>
+  </result>
+  <result>
+    <desc>
+      Dust Temperature
+    </desc>
+    <data>
+      <image>
+        https://irsa.ipac.caltech.edu:443//workspace/TMP_XBqSxd_3865249/DUST/357.82981_-32.53572_eq.v0001/p126temp.fits
+      </image>
+    </data>
+    <statistics>
+      <refPixelValue>
+          18.0428 (K)
+      </refPixelValue>
+      <refCoordinate>
+        357.829810 -32.535720 equ J2000
+      </refCoordinate>
+      <meanValue>
+        18.0412 (K)
+      </meanValue>
+      <std>
+         0.0029 (K)
+      </std>
+      <maxValue>
+        18.0451 (K)
+      </maxValue>
+      <minValue>
+        18.0353 (K)
+      </minValue>
+    </statistics>
+  </result>
+</results>
